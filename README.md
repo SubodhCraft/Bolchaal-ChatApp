@@ -30,6 +30,13 @@ npm run dev
 - **`/client`**: Next.js 14 frontend with App Router and Vanilla CSS.
 - **`/server`**: Node.js & Express backend with Socket.io and Mongoose.
 
+## 🔱 Branching Strategy
+
+This project follows a professional branching model:
+- `main`: Production-ready, stable code.
+- `develop`: Integration branch for finished features.
+- `feature/*`: Active development branches (e.g., `feature/auth-setup`).
+
 ## 🛠️ Built With
 - **Frontend**: Next.js, React, Lucide Icons, Framer Motion
 - **Backend**: Node.js, Express, Socket.io
